@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "NunitoSans";
+  src: url("./fonts/NunitoSans-Italic-VariableFont_YTLC,opsz,wdth,wght.ttf")
+    format("truetype");
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "NunitoSans";
+  src: url("./fonts/NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf")
+    format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@theme {
+  --font-sans: sans, NunitoSans;
+  --font-serif: NunitoSans;
+  --font-mono: NunitoSans;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.container {
+  max-width: 1440px;
+  padding: 0 24px;
+}
