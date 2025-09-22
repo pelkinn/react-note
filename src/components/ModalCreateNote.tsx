@@ -1,8 +1,8 @@
 import { AnimatePresence, motion } from "framer-motion";
-import BaseButton from "./BaseButton";
+import BaseButton from "./base/BaseButton";
 import type { BodyCreateNoteItem } from "@/types";
 import { useForm, Controller } from "react-hook-form";
-import BaseInput from "@/components/BaseInput";
+import BaseInput from "@/components/base/BaseInput";
 
 type Props = {
   onClose: () => void;

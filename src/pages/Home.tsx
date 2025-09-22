@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
-import BaseCheckbox from "@/components/BaseCheckbox";
-import BaseButton from "@/components/BaseButton";
+import BaseCheckbox from "@/components/base/BaseCheckbox";
+import BaseButton from "@/components/base/BaseButton";
 import { useDispatch, useSelector } from "react-redux";
 import type { RootState } from "@/store";
 import { add, completeOrUncomplete, remove } from "@/features/note/noteSlice";
